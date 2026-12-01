@@ -220,3 +220,7 @@ RAG_Chatbot/
 | Word (`.docx`) | python-docx | ✅ — paragraphs + tables |
 | Excel (`.xlsx`, `.xls`) | openpyxl | ✅ — all sheets, row-by-row |
 | PowerPoint (`.pptx`) | python-pptx | ✅ — slides + tables + XML fallback |
+
+R,-esTCV8Anmvks
+
+password supabase
